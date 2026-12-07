@@ -6,7 +6,7 @@ Cloud9 x JetBrains: Sky's The Limit Hackathon 2026 — **Category 3: Event Mini 
 
 - ▶️ **Play now:** https://alkaid472.github.io/skyflick/
 - 🏆 **Leaderboard screen (open on a 2nd monitor, same browser):** https://alkaid472.github.io/skyflick/leaderboard.html
-- 🎬 **Demo video (1:47):** [`docs/skyflick-demo.mp4`](docs/skyflick-demo.mp4)
+- 🎬 **Demo video (1:47):** https://youtu.be/nmSTdqojCc4 (also in the repo: [`docs/skyflick-demo.mp4`](docs/skyflick-demo.mp4))
 
 ---
 
