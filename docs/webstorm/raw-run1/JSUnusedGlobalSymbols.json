@@ -1,0 +1,144 @@
+{
+  "problems": [
+    {
+      "file": "file://$PROJECT_DIR$/js/game.js",
+      "line": 482,
+      "offset": 8,
+      "length": 6,
+      "module": "skyflick",
+      "problem_class": {
+        "name": "Unused global symbol",
+        "id": "JSUnusedGlobalSymbols",
+        "severity": "WARNING",
+        "attribute_key": "WARNING_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/js/game.js"
+      },
+      "highlighted_element": "screen",
+      "language": "JavaScript",
+      "description": "Unused property screen"
+    },
+    {
+      "file": "file://$PROJECT_DIR$/js/game.js",
+      "line": 484,
+      "offset": 8,
+      "length": 6,
+      "module": "skyflick",
+      "problem_class": {
+        "name": "Unused global symbol",
+        "id": "JSUnusedGlobalSymbols",
+        "severity": "WARNING",
+        "attribute_key": "WARNING_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/js/game.js"
+      },
+      "highlighted_element": "result",
+      "language": "JavaScript",
+      "description": "Unused property result"
+    },
+    {
+      "file": "file://$PROJECT_DIR$/js/game.js",
+      "line": 485,
+      "offset": 8,
+      "length": 8,
+      "module": "skyflick",
+      "problem_class": {
+        "name": "Unused global symbol",
+        "id": "JSUnusedGlobalSymbols",
+        "severity": "WARNING",
+        "attribute_key": "WARNING_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/js/game.js"
+      },
+      "highlighted_element": "sessions",
+      "language": "JavaScript",
+      "description": "Unused property sessions"
+    },
+    {
+      "file": "file://$PROJECT_DIR$/js/game.js",
+      "line": 486,
+      "offset": 8,
+      "length": 9,
+      "module": "skyflick",
+      "problem_class": {
+        "name": "Unused global symbol",
+        "id": "JSUnusedGlobalSymbols",
+        "severity": "WARNING",
+        "attribute_key": "WARNING_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/js/game.js"
+      },
+      "highlighted_element": "particles",
+      "language": "JavaScript",
+      "description": "Unused property particles"
+    },
+    {
+      "file": "file://$PROJECT_DIR$/js/game.js",
+      "line": 487,
+      "offset": 8,
+      "length": 3,
+      "module": "skyflick",
+      "problem_class": {
+        "name": "Unused global symbol",
+        "id": "JSUnusedGlobalSymbols",
+        "severity": "WARNING",
+        "attribute_key": "WARNING_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/js/game.js"
+      },
+      "highlighted_element": "fps",
+      "language": "JavaScript",
+      "description": "Unused property fps"
+    },
+    {
+      "file": "file://$PROJECT_DIR$/js/game.js",
+      "line": 488,
+      "offset": 4,
+      "length": 8,
+      "module": "skyflick",
+      "problem_class": {
+        "name": "Unused global symbol",
+        "id": "JSUnusedGlobalSymbols",
+        "severity": "WARNING",
+        "attribute_key": "WARNING_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/js/game.js"
+      },
+      "highlighted_element": "toClient",
+      "language": "ECMAScript 6",
+      "description": "Unused property toClient"
+    },
+    {
+      "file": "file://$PROJECT_DIR$/js/core.js",
+      "line": 294,
+      "offset": 77,
+      "length": 6,
+      "module": "skyflick",
+      "problem_class": {
+        "name": "Unused global symbol",
+        "id": "JSUnusedGlobalSymbols",
+        "severity": "WARNING",
+        "attribute_key": "WARNING_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/js/core.js"
+      },
+      "highlighted_element": "median",
+      "language": "ECMAScript 6",
+      "description": "Unused property median"
+    }
+  ]
+}

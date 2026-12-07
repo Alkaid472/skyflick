@@ -1,0 +1,9 @@
+{
+  "name": "SkyFlick",
+  "short_name": "SkyFlick",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "background_color": "#06122b",
+  "theme_color": "#06122b",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

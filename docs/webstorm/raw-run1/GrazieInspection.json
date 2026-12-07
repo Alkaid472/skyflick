@@ -1,0 +1,24 @@
+{
+  "problems": [
+    {
+      "file": "file://$PROJECT_DIR$/test/core.test.js",
+      "line": 1,
+      "offset": 65,
+      "length": 9,
+      "module": "skyflick",
+      "problem_class": {
+        "name": "Grammar",
+        "id": "GrazieInspection",
+        "severity": "GRAMMAR_ERROR",
+        "attribute_key": "GRAMMAR_ERROR"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/test/core.test.js"
+      },
+      "highlighted_element": "test test",
+      "language": "JavaScript",
+      "description": "Possible typo: you repeated a word."
+    }
+  ]
+}

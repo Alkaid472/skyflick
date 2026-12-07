@@ -1,0 +1,7 @@
+$ python3 test/soak.py 5 6   # 2026-12-07 headless Chromium, 5 back-to-back players, 6-second rounds
+session  1: score   1891 acc 100% median  425ms  board rows 1  fps 38  heap 2.6MB
+session  2: score   1694 acc 100% median  492ms  board rows 2  fps 59  heap 1.4MB
+session  3: score   2245 acc  90% median  267ms  board rows 3  fps 60  heap 1.5MB
+session  4: score   1470 acc  82% median  633ms  board rows 4  fps 60  heap 1.4MB
+session  5: score   2009 acc  90% median  633ms  board rows 5  fps 60  heap 2.3MB
+OK: 5 sessions, no JS errors, leaderboard live-updated, heap growth +0.8 MB

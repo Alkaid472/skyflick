@@ -1,0 +1,204 @@
+{
+  "problems": [
+    {
+      "file": "file://$PROJECT_DIR$/css/style.css",
+      "line": 3,
+      "offset": 6,
+      "length": 5,
+      "problem_class": {
+        "name": "Unused selector",
+        "id": "CssUnusedSymbol",
+        "severity": "WARNING",
+        "attribute_key": "NOT_USED_ELEMENT_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/css/style.css"
+      },
+      "hints": [],
+      "highlighted_element": "#game",
+      "language": "CSS",
+      "description": "Selector game is never used"
+    },
+    {
+      "file": "file://$PROJECT_DIR$/css/style.css",
+      "line": 4,
+      "offset": 0,
+      "length": 7,
+      "problem_class": {
+        "name": "Unused selector",
+        "id": "CssUnusedSymbol",
+        "severity": "WARNING",
+        "attribute_key": "NOT_USED_ELEMENT_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/css/style.css"
+      },
+      "hints": [],
+      "highlighted_element": ".corner",
+      "language": "CSS",
+      "description": "Selector corner is never used"
+    },
+    {
+      "file": "file://$PROJECT_DIR$/css/style.css",
+      "line": 5,
+      "offset": 0,
+      "length": 7,
+      "problem_class": {
+        "name": "Unused selector",
+        "id": "CssUnusedSymbol",
+        "severity": "WARNING",
+        "attribute_key": "NOT_USED_ELEMENT_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/css/style.css"
+      },
+      "hints": [],
+      "highlighted_element": ".corner",
+      "language": "CSS",
+      "description": "Selector corner is never used"
+    },
+    {
+      "file": "file://$PROJECT_DIR$/css/style.css",
+      "line": 6,
+      "offset": 4,
+      "length": 6,
+      "problem_class": {
+        "name": "Unused selector",
+        "id": "CssUnusedSymbol",
+        "severity": "WARNING",
+        "attribute_key": "NOT_USED_ELEMENT_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/css/style.css"
+      },
+      "hints": [],
+      "highlighted_element": ".board",
+      "language": "CSS",
+      "description": "Selector board is never used"
+    },
+    {
+      "file": "file://$PROJECT_DIR$/css/style.css",
+      "line": 16,
+      "offset": 10,
+      "length": 4,
+      "problem_class": {
+        "name": "Unused selector",
+        "id": "CssUnusedSymbol",
+        "severity": "WARNING",
+        "attribute_key": "NOT_USED_ELEMENT_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/css/style.css"
+      },
+      "hints": [],
+      "highlighted_element": ".ini",
+      "language": "CSS",
+      "description": "Selector ini is never used"
+    },
+    {
+      "file": "file://$PROJECT_DIR$/css/style.css",
+      "line": 17,
+      "offset": 10,
+      "length": 4,
+      "problem_class": {
+        "name": "Unused selector",
+        "id": "CssUnusedSymbol",
+        "severity": "WARNING",
+        "attribute_key": "NOT_USED_ELEMENT_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/css/style.css"
+      },
+      "hints": [],
+      "highlighted_element": ".pts",
+      "language": "CSS",
+      "description": "Selector pts is never used"
+    },
+    {
+      "file": "file://$PROJECT_DIR$/css/style.css",
+      "line": 18,
+      "offset": 10,
+      "length": 5,
+      "problem_class": {
+        "name": "Unused selector",
+        "id": "CssUnusedSymbol",
+        "severity": "WARNING",
+        "attribute_key": "NOT_USED_ELEMENT_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/css/style.css"
+      },
+      "hints": [],
+      "highlighted_element": ".meta",
+      "language": "CSS",
+      "description": "Selector meta is never used"
+    },
+    {
+      "file": "file://$PROJECT_DIR$/css/style.css",
+      "line": 19,
+      "offset": 9,
+      "length": 6,
+      "problem_class": {
+        "name": "Unused selector",
+        "id": "CssUnusedSymbol",
+        "severity": "WARNING",
+        "attribute_key": "NOT_USED_ELEMENT_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/css/style.css"
+      },
+      "hints": [],
+      "highlighted_element": ".fresh",
+      "language": "CSS",
+      "description": "Selector fresh is never used"
+    },
+    {
+      "file": "file://$PROJECT_DIR$/css/style.css",
+      "line": 20,
+      "offset": 9,
+      "length": 6,
+      "problem_class": {
+        "name": "Unused selector",
+        "id": "CssUnusedSymbol",
+        "severity": "WARNING",
+        "attribute_key": "NOT_USED_ELEMENT_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/css/style.css"
+      },
+      "hints": [],
+      "highlighted_element": ".empty",
+      "language": "CSS",
+      "description": "Selector empty is never used"
+    },
+    {
+      "file": "file://$PROJECT_DIR$/css/style.css",
+      "line": 21,
+      "offset": 7,
+      "length": 4,
+      "problem_class": {
+        "name": "Unused selector",
+        "id": "CssUnusedSymbol",
+        "severity": "WARNING",
+        "attribute_key": "NOT_USED_ELEMENT_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/css/style.css"
+      },
+      "hints": [],
+      "highlighted_element": ".cta",
+      "language": "CSS",
+      "description": "Selector cta is never used"
+    }
+  ]
+}

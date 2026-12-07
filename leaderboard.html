@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SkyFlick - Live Leaderboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="board">
+  <header>
+    <h1>SKYFLICK</h1>
+    <p>Live booth leaderboard &middot; <span id="date"></span> &middot; <span id="status">offline-ready</span></p>
+  </header>
+  <main>
+    <section>
+      <h2>Today's Top 10</h2>
+      <ol id="today"></ol>
+    </section>
+    <section>
+      <h2>All-time Top 5</h2>
+      <ol id="alltime"></ol>
+      <div class="cta">Beat the top score at the booth!<br><small>45 seconds &middot; mouse only &middot; free to play</small></div>
+    </section>
+  </main>
+  <script src="js/core.js"></script>
+  <script src="js/store.js"></script>
+  <script>
+    (function () {
+      "use strict";
+      const C = self.SkyCore;
+      const S = self.SkyStore;
+      let lastTop = "";
+      function row(e, i, fresh) {
+        const li = document.createElement("li");
+        if (fresh) li.className = "fresh";
+        li.innerHTML = "<b>" + (i + 1) + "</b><span class='ini'></span><span class='pts'></span><span class='meta'></span>";
+        li.querySelector(".ini").textContent = e.initials;
+        li.querySelector(".pts").textContent = e.score.toLocaleString();
+        li.querySelector(".meta").textContent = e.accuracy + "% \u00b7 " + e.medianReaction + "ms";
+        return li;
+      }
+      /** @param {{days: Object<string, Array<{initials: string, score: number, accuracy: number, medianReaction: number, at: number}>>, allTime: Array<{initials: string, score: number, accuracy: number, medianReaction: number, at: number}>}} b */
+      function render(b) {
+        const now = new Date();
+        document.getElementById("date").textContent = C.dayKey(now);
+        const today = b.days[C.dayKey(now)] || [];
+        const newest = today.reduce((m, e) => Math.max(m, e.at), 0);
+        const t = document.getElementById("today");
+        t.replaceChildren(...today.map((e, i) => row(e, i, e.at === newest && Date.now() - e.at < 15000)));
+        if (!today.length) t.innerHTML = "<li class='empty'>No scores yet today</li>";
+        const a = document.getElementById("alltime");
+        a.replaceChildren(...b.allTime.slice(0, 5).map((e, i) => row(e, i, false)));
+        const top = today[0] ? today[0].initials + today[0].score : "";
+        if (top && top !== lastTop && lastTop) document.body.animate([{ filter: "brightness(1.8)" }, { filter: "none" }], 900);
+        lastTop = top;
+      }
+      render(S.load());
+      S.onChange(render);
+      setInterval(() => render(S.load()), 5000); // also rolls over at midnight
+    })();
+  </script>
+</body>
+</html>

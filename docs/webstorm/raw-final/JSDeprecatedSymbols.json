@@ -1,0 +1,23 @@
+{
+  "problems": [
+    {
+      "file": "file://$PROJECT_DIR$/js/game.js",
+      "line": 82,
+      "offset": 23,
+      "length": 7,
+      "problem_class": {
+        "name": "Deprecated symbol used",
+        "id": "JSDeprecatedSymbols",
+        "severity": "WEAK WARNING",
+        "attribute_key": "DEPRECATED_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/js/game.js"
+      },
+      "highlighted_element": "summary",
+      "language": "JavaScript",
+      "description": "Deprecated symbol used, consult docs for better alternative"
+    }
+  ]
+}

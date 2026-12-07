@@ -1,0 +1,23 @@
+html, body { margin: 0; height: 100%; background: #020814; color: #fff; overflow: hidden;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+canvas#game { display: block; width: 100vw; height: 100vh; cursor: none; touch-action: none; user-select: none; }
+.corner { position: fixed; right: 10px; bottom: 8px; color: #bfe9ff88; font-size: 12px; text-decoration: none; }
+.corner:hover { color: #bfe9ff; }
+body.board { background: linear-gradient(#06122b, #0b3a6e 60%, #1d8fd8); overflow: auto; }
+.board header { text-align: center; padding: 2vh 0 0; }
+.board h1 { font-size: 9vh; margin: 0; letter-spacing: .08em; font-weight: 900; }
+.board header p { margin: 0; color: #bfe9ff; font-size: 2.4vh; }
+.board main { display: grid; grid-template-columns: 3fr 2fr; gap: 3vw; padding: 2vh 4vw; }
+.board h2 { color: #ffd166; font-size: 3.6vh; margin: 1vh 0; }
+.board ol { list-style: none; padding: 0; margin: 0; }
+.board li { display: grid; grid-template-columns: 6vh 1fr auto auto; align-items: center; gap: 2vw;
+  background: #ffffff12; border-radius: 1.2vh; margin: .8vh 0; padding: .9vh 2vh; font-size: 4vh; }
+.board li b { color: #ffd166; }
+.board li .ini { font-weight: 800; letter-spacing: .1em; }
+.board li .pts { font-weight: 800; }
+.board li .meta { color: #bfe9ff; font-size: 2vh; }
+.board li.fresh { background: #ffd16640; animation: pop 1s ease-out 3; }
+.board li.empty { display: block; color: #bfe9ff; font-size: 3vh; }
+.board .cta { margin-top: 4vh; font-size: 4vh; font-weight: 800; text-align: center; color: #fff; }
+.board .cta small { font-size: 2.2vh; color: #bfe9ff; font-weight: 600; }
+@keyframes pop { 50% { transform: scale(1.04); } }

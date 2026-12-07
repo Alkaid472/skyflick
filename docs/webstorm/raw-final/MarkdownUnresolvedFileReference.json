@@ -1,0 +1,42 @@
+{
+  "problems": [
+    {
+      "file": "file://$PROJECT_DIR$/README.md",
+      "line": 86,
+      "offset": 423,
+      "length": 12,
+      "problem_class": {
+        "name": "Unresolved file references",
+        "id": "MarkdownUnresolvedFileReference",
+        "severity": "WARNING",
+        "attribute_key": "WARNING_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/README.md"
+      },
+      "highlighted_element": "soak-run.txt",
+      "language": "Markdown",
+      "description": "Cannot resolve file \u0027soak-run.txt\u0027"
+    },
+    {
+      "file": "file://$PROJECT_DIR$/README.md",
+      "line": 95,
+      "offset": 36,
+      "length": 12,
+      "problem_class": {
+        "name": "Unresolved file references",
+        "id": "MarkdownUnresolvedFileReference",
+        "severity": "WARNING",
+        "attribute_key": "WARNING_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/README.md"
+      },
+      "highlighted_element": "JETBRAINS.md",
+      "language": "Markdown",
+      "description": "Cannot resolve file \u0027JETBRAINS.md\u0027"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "problems": [
+    {
+      "file": "file://$PROJECT_DIR$/js/game.js",
+      "line": 239,
+      "offset": 11,
+      "length": 8,
+      "module": "skyflick",
+      "problem_class": {
+        "name": "Pointless arithmetic expression",
+        "id": "PointlessArithmeticExpressionJS",
+        "severity": "WARNING",
+        "attribute_key": "WARNING_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/js/game.js"
+      },
+      "highlighted_element": "-r * 1.0",
+      "language": "ECMAScript 6",
+      "description": "-r * 1.0 can be replaced with -r"
+    },
+    {
+      "file": "file://$PROJECT_DIR$/test/core.test.js",
+      "line": 64,
+      "offset": 25,
+      "length": 14,
+      "module": "skyflick",
+      "problem_class": {
+        "name": "Pointless arithmetic expression",
+        "id": "PointlessArithmeticExpressionJS",
+        "severity": "WARNING",
+        "attribute_key": "WARNING_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/test/core.test.js"
+      },
+      "highlighted_element": "(100 + 60) * 1",
+      "language": "ECMAScript 6",
+      "description": "(100 + 60) * 1 can be replaced with (100 + 60)"
+    }
+  ]
+}

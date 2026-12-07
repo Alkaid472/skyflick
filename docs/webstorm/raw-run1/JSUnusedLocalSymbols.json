@@ -1,0 +1,44 @@
+{
+  "problems": [
+    {
+      "file": "file://$PROJECT_DIR$/js/game.js",
+      "line": 173,
+      "offset": 14,
+      "length": 1,
+      "module": "skyflick",
+      "problem_class": {
+        "name": "Unused local symbol",
+        "id": "JSUnusedLocalSymbols",
+        "severity": "WARNING",
+        "attribute_key": "NOT_USED_ELEMENT_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/js/game.js"
+      },
+      "highlighted_element": "i",
+      "language": "JavaScript",
+      "description": "Unused constant i"
+    },
+    {
+      "file": "file://$PROJECT_DIR$/js/game.js",
+      "line": 438,
+      "offset": 22,
+      "length": 3,
+      "module": "skyflick",
+      "problem_class": {
+        "name": "Unused local symbol",
+        "id": "JSUnusedLocalSymbols",
+        "severity": "WARNING",
+        "attribute_key": "NOT_USED_ELEMENT_ATTRIBUTES"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/js/game.js"
+      },
+      "highlighted_element": "now",
+      "language": "JavaScript",
+      "description": "Unused parameter now"
+    }
+  ]
+}

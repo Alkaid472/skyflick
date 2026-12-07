@@ -1,0 +1,99 @@
+{
+  "problems": [
+    {
+      "file": "file://$PROJECT_DIR$/README.md",
+      "line": 86,
+      "offset": 365,
+      "length": 9,
+      "problem_class": {
+        "name": "Style",
+        "id": "GrazieStyle",
+        "severity": "STYLE_SUGGESTION",
+        "attribute_key": "TEXT_STYLE_SUGGESTION"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/README.md"
+      },
+      "highlighted_element": "occurred.",
+      "language": "Markdown",
+      "description": "Long sentences (57 words here) are harder to read, according to the research; consider splitting"
+    },
+    {
+      "file": "file://$PROJECT_DIR$/README.md",
+      "line": 99,
+      "offset": 58,
+      "length": 11,
+      "problem_class": {
+        "name": "Style",
+        "id": "GrazieStyle",
+        "severity": "STYLE_SUGGESTION",
+        "attribute_key": "TEXT_STYLE_SUGGESTION"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/README.md"
+      },
+      "highlighted_element": "synthesised",
+      "language": "Markdown",
+      "description": "American English uses \u0027-iz-\u0027 in suffixes"
+    },
+    {
+      "file": "file://$PROJECT_DIR$/docs/METHODOLOGY.md",
+      "line": 5,
+      "offset": 284,
+      "length": 6,
+      "problem_class": {
+        "name": "Style",
+        "id": "GrazieStyle",
+        "severity": "STYLE_SUGGESTION",
+        "attribute_key": "TEXT_STYLE_SUGGESTION"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/docs/METHODOLOGY.md"
+      },
+      "highlighted_element": "Wi-Fi.",
+      "language": "Markdown",
+      "description": "Long sentences (46 words here) are harder to read, according to the research; consider splitting"
+    },
+    {
+      "file": "file://$PROJECT_DIR$/docs/METHODOLOGY.md",
+      "line": 13,
+      "offset": 24,
+      "length": 14,
+      "problem_class": {
+        "name": "Style",
+        "id": "GrazieStyle",
+        "severity": "STYLE_SUGGESTION",
+        "attribute_key": "TEXT_STYLE_SUGGESTION"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/docs/METHODOLOGY.md"
+      },
+      "highlighted_element": "prioritisation",
+      "language": "Markdown",
+      "description": "American English uses \u0027-iz-\u0027 in suffixes"
+    },
+    {
+      "file": "file://$PROJECT_DIR$/docs/METHODOLOGY.md",
+      "line": 16,
+      "offset": 271,
+      "length": 6,
+      "problem_class": {
+        "name": "Style",
+        "id": "GrazieStyle",
+        "severity": "STYLE_SUGGESTION",
+        "attribute_key": "TEXT_STYLE_SUGGESTION"
+      },
+      "entry_point": {
+        "TYPE": "file",
+        "FQNAME": "file://$PROJECT_DIR$/docs/METHODOLOGY.md"
+      },
+      "highlighted_element": "tests.",
+      "language": "Markdown",
+      "description": "Long sentences (40 words here) are harder to read, according to the research; consider splitting"
+    }
+  ]
+}
